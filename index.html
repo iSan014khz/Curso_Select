@@ -1,161 +1,90 @@
 <!DOCTYPE html>
-
 <html lang="es">
 
 <head>
     <meta charset="utf-8" />
-    <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport" />
-    <title>Asesorías Select BUAP 2027 | Tu Futuro Universitario</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+    <title>Reto EXANI 2027 · Curso Intensivo Admisión BUAP 2027</title>
     <meta name="description"
-        content="8 asesoras expertas, 4 áreas del examen, modalidad virtual y presencial. Asegura tu lugar en la BUAP 2027 con Asesorías Select." />
-    <!-- Color de la barra del navegador en el celular: el mismo azul marino del encabezado -->
-    <meta name="theme-color" content="#0a1530" />
+        content="Curso intensivo de admisión BUAP 2027 (EXANI I y II): 560 horas en vivo con 8 profesoras de la BUAP, 4 Classrooms con grabaciones, 100 guías PDF y Kit gratuito. Pago único de $500 MXN." />
+    <meta name="theme-color" content="#071729" />
     <meta name="color-scheme" content="light" />
-    <link rel="icon"
-        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%235645d4'/%3E%3Cpath d='M16 7 29 13 16 19 3 13z' fill='%23fff'/%3E%3Cpath d='M8 17v4.5c0 1.8 3.6 3.5 8 3.5s8-1.7 8-3.5V17l-8 3.7z' fill='%23fff'/%3E%3C/svg%3E" />
-
-    <script>
-        // Corre antes del primer pintado. Decide si esta visita usa animaciones y arranca la descarga de Motion.
-        // La página se ve completa sin esto: solo se ocultan [data-hero] y [data-reveal] mientras Motion carga.
-        (function (d) {
-            d.classList.add('js');
-            if (!window.matchMedia || !('IntersectionObserver' in window)) return;
-            d.setAttribute('data-motion', 'pending');
-            // Guardias: si Motion no llega a tiempo (CDN caído, bloqueado o red lenta), todo se muestra sin animar.
-            // El hero espera poco porque es lo primero que se ve; lo demás está bajo el pliegue y espera más.
-            setTimeout(function () {
-                if (d.getAttribute('data-motion') === 'pending') d.setAttribute('data-hero-skip', '');
-            }, 1000);
-            setTimeout(function () {
-                if (d.getAttribute('data-motion') === 'pending') d.setAttribute('data-motion', 'off');
-            }, 2500);
-            // Motion (versión fija) y sus dependencias se piden ya, en paralelo con la hoja de estilos, y no en
-            // cascada al terminar de cargar la página: el hero espera a Motion, así que cada 100 ms cuenta.
-            var cdn = 'https://cdn.jsdelivr.net/npm/';
-            ['framer-motion@13.4.6/dom', 'motion-dom@13.4.5', 'motion-utils@13.3.0'].forEach(function (paquete) {
-                var enlace = document.createElement('link');
-                enlace.rel = 'modulepreload';
-                enlace.href = cdn + paquete + '/+esm';
-                document.head.appendChild(enlace);
-            });
-            window.__motion = import(cdn + 'motion@13.4.6/+esm');
-            // El fallo lo atiende animaciones.js; esto solo evita el aviso de "promesa rechazada sin atender"
-            window.__motion.catch(function () { });
-        })(document.documentElement);
-    </script>
+    <meta property="og:title" content="Reto EXANI 2027 · Curso Intensivo Admisión BUAP 2027" />
+    <meta property="og:description" content="560 horas en vivo por Zoom y Meet, 8 profesoras BUAP, 100 guías EXANI y Kit PDF gratis. Pago único de $500 MXN por 5 meses." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/png" href="assets/logo-reto-exani.png" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&amp;display=swap"
-        rel="stylesheet" />
-    <!-- CSS -->
-    <link rel="stylesheet" href="CSS/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="CSS/main.css" />
+    <script>document.documentElement.classList.add('js');</script>
 </head>
 
 <body>
     <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-    <!-- Iconos (sprite en línea: sin fuente de iconos ni peticiones extra) -->
-    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <!-- Sprite SVG en línea: trazo uniforme de 1.75px, sin dependencias ni emojis -->
+    <svg width="0" height="0" class="svg-sprite" aria-hidden="true" focusable="false">
         <defs>
-            <symbol id="i-school" viewBox="0 0 24 24">
-                <path
-                    d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
-                <path d="M22 10v6" />
-                <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+            <symbol id="i-message-circle" viewBox="0 0 24 24">
+                <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+            </symbol>
+            <symbol id="i-download" viewBox="0 0 24 24">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" x2="12" y1="15" y2="3" />
+            </symbol>
+            <symbol id="i-check" viewBox="0 0 24 24">
+                <path d="M20 6 9 17l-5-5" />
+            </symbol>
+            <symbol id="i-x" viewBox="0 0 24 24">
+                <path d="M18 6 6 18" />
+                <path d="m6 6 12 12" />
+            </symbol>
+            <symbol id="i-plus" viewBox="0 0 24 24">
+                <path d="M12 5v14" />
+                <path d="M5 12h14" />
+            </symbol>
+            <symbol id="i-arrow-right" viewBox="0 0 24 24">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+            </symbol>
+            <symbol id="i-expand" viewBox="0 0 24 24">
+                <path d="m15 3 6 6" />
+                <path d="M21 3v6h-6" />
+                <path d="m9 21-6-6" />
+                <path d="M3 21v-6h6" />
+            </symbol>
+            <symbol id="i-book" viewBox="0 0 24 24">
+                <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
             </symbol>
             <symbol id="i-flask" viewBox="0 0 24 24">
-                <path
-                    d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2" />
+                <path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2" />
                 <path d="M8.5 2h7" />
                 <path d="M7 16h10" />
             </symbol>
-            <symbol id="i-ruler" viewBox="0 0 24 24">
-                <path
-                    d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z" />
-                <path d="m14.5 12.5 2-2" />
-                <path d="m11.5 9.5 2-2" />
-                <path d="m8.5 6.5 2-2" />
-                <path d="m17.5 15.5 2-2" />
+            <symbol id="i-compass" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10" />
+                <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" />
             </symbol>
             <symbol id="i-globe" viewBox="0 0 24 24">
                 <circle cx="12" cy="12" r="10" />
                 <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
                 <path d="M2 12h20" />
             </symbol>
-            <symbol id="i-banknote" viewBox="0 0 24 24">
-                <rect width="20" height="12" x="2" y="6" rx="2" />
-                <circle cx="12" cy="12" r="2" />
-                <path d="M6 12h.01M18 12h.01" />
+            <symbol id="i-bar-chart" viewBox="0 0 24 24">
+                <line x1="12" x2="12" y1="20" y2="10" />
+                <line x1="18" x2="18" y1="20" y2="4" />
+                <line x1="6" x2="6" y1="20" y2="16" />
             </symbol>
-            <symbol id="i-monitor" viewBox="0 0 24 24">
-                <rect width="20" height="14" x="2" y="3" rx="2" />
-                <path d="M8 21h8" />
-                <path d="M12 17v4" />
-            </symbol>
-            <symbol id="i-clock" viewBox="0 0 24 24">
-                <circle cx="12" cy="12" r="10" />
-                <path d="M12 6v6l4 2" />
-            </symbol>
-            <symbol id="i-messages" viewBox="0 0 24 24">
-                <path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2z" />
-                <path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1" />
-            </symbol>
-            <symbol id="i-calendar-check" viewBox="0 0 24 24">
-                <path d="M8 2v4" />
-                <path d="M16 2v4" />
-                <rect width="18" height="18" x="3" y="4" rx="2" />
-                <path d="M3 10h18" />
-                <path d="m9 16 2 2 4-4" />
+            <symbol id="i-video" viewBox="0 0 24 24">
+                <path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5" />
+                <rect x="2" y="6" width="14" height="12" rx="2" />
             </symbol>
             <symbol id="i-map-pin" viewBox="0 0 24 24">
                 <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
                 <circle cx="12" cy="10" r="3" />
-            </symbol>
-            <symbol id="i-circle-check" viewBox="0 0 24 24">
-                <circle cx="12" cy="12" r="10" />
-                <path d="m9 12 2 2 4-4" />
-            </symbol>
-            <symbol id="i-badge-check" viewBox="0 0 24 24">
-                <path
-                    d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" />
-                <path d="m9 12 2 2 4-4" />
-            </symbol>
-            <symbol id="i-rocket" viewBox="0 0 24 24">
-                <path
-                    d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z" />
-                <path
-                    d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z" />
-                <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0" />
-                <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" />
-            </symbol>
-            <symbol id="i-list-checks" viewBox="0 0 24 24">
-                <path d="m3 17 2 2 4-4" />
-                <path d="m3 7 2 2 4-4" />
-                <path d="M13 6h8" />
-                <path d="M13 12h8" />
-                <path d="M13 18h8" />
-            </symbol>
-            <symbol id="i-trophy" viewBox="0 0 24 24">
-                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
-                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
-                <path d="M4 22h16" />
-                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
-                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
-                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
-            </symbol>
-            <symbol id="i-zap" viewBox="0 0 24 24">
-                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
-            </symbol>
-            <symbol id="i-timer" viewBox="0 0 24 24">
-                <path d="M10 2h4" />
-                <path d="m12 14 3-3" />
-                <circle cx="12" cy="14" r="8" />
-            </symbol>
-            <symbol id="i-shield-check" viewBox="0 0 24 24">
-                <path
-                    d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
-                <path d="m9 12 2 2 4-4" />
             </symbol>
             <symbol id="i-file-text" viewBox="0 0 24 24">
                 <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
@@ -169,425 +98,502 @@
                 <path d="m16 6-4-4-4 4" />
                 <path d="M12 2v13" />
             </symbol>
-            <symbol id="i-x" viewBox="0 0 24 24">
-                <path d="M18 6 6 18" />
-                <path d="m6 6 12 12" />
-            </symbol>
             <symbol id="i-link" viewBox="0 0 24 24">
                 <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
                 <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
             </symbol>
-            <symbol id="i-message-circle" viewBox="0 0 24 24">
-                <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
-            </symbol>
             <symbol id="i-phone" viewBox="0 0 24 24">
-                <path
-                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
             </symbol>
-            <symbol id="i-users" viewBox="0 0 24 24">
-                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
-                <circle cx="9" cy="7" r="4" />
-                <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
-                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
-            </symbol>
-            <symbol id="i-check" viewBox="0 0 24 24">
-                <path d="M20 6 9 17l-5-5" />
+            <symbol id="i-refresh" viewBox="0 0 24 24">
+                <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+                <path d="M3 3v5h5" />
             </symbol>
         </defs>
     </svg>
 
     <header class="site-header">
         <div class="site-header__bar container">
-
-            <!-- Logo -->
-            <a class="brand" href="#inicio" aria-label="Asesorías Select, inicio">
-                <svg class="icon" aria-hidden="true">
-                    <use href="#i-school" />
-                </svg>
-                <span>Asesorías Select</span>
+            <a class="brand" href="#inicio" aria-label="Reto EXANI 2027, inicio">
+                <img class="brand__mark" src="assets/logo-reto-exani.png" alt="" width="34" height="34" />
+                <span class="brand__name">Reto EXANI 2027</span>
             </a>
 
-            <!-- Links desktop (se ocultan en mobile) -->
-            <nav class="nav" aria-label="Principal">
+            <nav class="nav" aria-label="Navegación principal">
                 <ul class="nav__list">
-                    <li><a class="nav__link" href="#curso">Sobre el curso</a></li>
-                    <li><a class="nav__link" href="#modalidad">Modalidad</a></li>
+                    <li><a class="nav__link" href="#reto">Reto EXANI</a></li>
+                    <li><a class="nav__link" href="#temario">Temario</a></li>
+                    <li><a class="nav__link" href="#horario">Horario</a></li>
+                    <li><a class="nav__link" href="#resultados">Resultados</a></li>
+                    <li><a class="nav__link" href="#kit">Kit gratis</a></li>
                     <li><a class="nav__link" href="#precio">Inversión</a></li>
                 </ul>
-                <a href="https://wa.me/522212043005?text=Holaa,%20me%20gustaría%20asegurar%20mi%20lugar%20en%20BUAP."
-                    target="_blank" rel="noopener noreferrer" class="btn btn--primary nav__cta">
-                    <svg class="icon icon--sm" aria-hidden="true">
-                        <use href="#i-message-circle" />
-                    </svg>
-                    Enviar WhatsApp
+                <a href="https://wa.me/5212205768678?text=Hola%2C%20me%20interesa%20el%20Curso%20Intensivo%20BUAP%202027%20(%24500%20pago%20%C3%BAnico)."
+                    target="_blank" rel="noopener noreferrer" data-wa-link class="btn btn--cta nav__cta">
+                    <svg class="icon icon--sm" aria-hidden="true"><use href="#i-message-circle" /></svg>
+                    WhatsApp
                 </a>
             </nav>
 
-            <!-- Burger (solo mobile y solo con JavaScript) -->
-            <button class="burger" id="burger" type="button" aria-label="Menú" aria-expanded="false"
-                aria-controls="mobileMenu">
+            <button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu">
                 <span class="burger__bar"></span>
                 <span class="burger__bar"></span>
                 <span class="burger__bar"></span>
             </button>
-
         </div>
 
-        <!-- Menú móvil: sin JS queda visible bajo la barra; con JS sale de detrás de ella -->
         <nav class="menu" id="mobileMenu" aria-label="Menú móvil">
-            <a href="#curso" class="menu__link" style="--i:0">Sobre el curso</a>
-            <a href="#modalidad" class="menu__link" style="--i:1">Modalidad</a>
-            <a href="#precio" class="menu__link" style="--i:2">Inversión</a>
-            <div class="menu__cta" style="--i:3">
-                <a href="https://wa.me/522212043005?text=Holaa,%20me%20gustaría%20asegurar%20mi%20lugar%20en%20BUAP."
-                    target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--lg btn--block">
-                    <svg class="icon icon--sm" aria-hidden="true">
-                        <use href="#i-message-circle" />
-                    </svg>
-                    Enviar WhatsApp
+            <a href="#reto" class="menu__link" style="--i:0">Reto EXANI (3 reactivos)</a>
+            <a href="#temario" class="menu__link" style="--i:1">Temario y áreas</a>
+            <a href="#horario" class="menu__link" style="--i:2">Horario en vivo</a>
+            <a href="#resultados" class="menu__link" style="--i:3">Resultados 2026</a>
+            <a href="#kit" class="menu__link" style="--i:4">Descargar Kit PDF gratis</a>
+            <a href="#precio" class="menu__link" style="--i:5">Inversión ($500)</a>
+            <div class="menu__cta" style="--i:6">
+                <a href="https://wa.me/5212205768678?text=Hola%2C%20me%20interesa%20el%20Curso%20Intensivo%20BUAP%202027%20(%24500%20pago%20%C3%BAnico)."
+                    target="_blank" rel="noopener noreferrer" data-wa-link class="btn btn--cta btn--lg btn--block">
+                    <svg class="icon icon--sm" aria-hidden="true"><use href="#i-message-circle" /></svg>
+                    Inscribirme por WhatsApp
                 </a>
             </div>
         </nav>
     </header>
 
-    <!-- Fuera del encabezado -->
     <div class="scrim" id="overlay"></div>
 
     <main id="contenido">
-
-        <!-- Hero Section -->
+        <!-- Hero -->
         <section class="hero" id="inicio" aria-labelledby="hero-titulo">
             <div class="container">
                 <div class="hero__grid">
-
-                    <div>
-                        <span class="hero__eyebrow" data-hero>Admisión BUAP 2027</span>
-                        <h1 class="hero__title" id="hero-titulo" data-hero>Asegura tu lugar en la BUAP 2027</h1>
-                        <p class="hero__lead" data-hero>
-                            8 asesoras expertas, 4 áreas del examen, un solo pago de <strong>$450 MXN</strong>. El
-                            camino a la universidad comienza aquí.
+                    <div class="hero__copy">
+                        <h1 class="hero__title" id="hero-titulo">Prepara tu examen BUAP 2027 en vivo, todos los días.</h1>
+                        <p class="hero__lead">
+                            Curso Intensivo EXANI I y II con <strong>8 profesoras de la BUAP</strong>, 560 horas en vivo por Zoom y Meet, 4 Classrooms con grabaciones y 100 guías en PDF por un solo pago de <strong>$500 MXN</strong>.
                         </p>
-                        <div class="hero__actions" data-hero>
-                            <a href="https://wa.me/522212043005?text=Holaa,%20me%20gustaría%20asegurar%20mi%20lugar%20en%20BUAP."
-                                target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--lg">
-                                <svg class="icon icon--sm" aria-hidden="true">
-                                    <use href="#i-message-circle" />
-                                </svg>
-                                ¡Inscribirme Hoy!
+                        <div class="hero__actions">
+                            <a href="https://wa.me/5212205768678?text=Hola%2C%20me%20interesa%20el%20Curso%20Intensivo%20BUAP%202027%20(%24500%20pago%20%C3%BAnico)."
+                                target="_blank" rel="noopener noreferrer" data-wa-link class="btn btn--cta btn--lg">
+                                <svg class="icon icon--sm" aria-hidden="true"><use href="#i-message-circle" /></svg>
+                                Inscribirme por WhatsApp
                             </a>
-                            <a href="#modalidad" class="btn btn--secondary-on-dark btn--lg">Ver modalidades</a>
+                            <a href="assets/kit-supervivencia-buap-2027.pdf" download="Kit-Supervivencia-BUAP-2027.pdf"
+                                class="btn btn--ghost-dark btn--lg">
+                                <svg class="icon icon--sm" aria-hidden="true"><use href="#i-download" /></svg>
+                                Descargar Kit PDF gratis
+                            </a>
                         </div>
+
+                        <dl class="hero__facts" aria-label="Datos clave del curso">
+                            <div class="hero__fact">
+                                <dt>Horario en vivo</dt>
+                                <dd>Lun – Dom · 7 a 11 pm</dd>
+                            </div>
+                            <div class="hero__fact">
+                                <dt>Duración real</dt>
+                                <dd>10 dic 2026 – 1 jun 2027</dd>
+                            </div>
+                            <div class="hero__fact">
+                                <dt>Inversión total</dt>
+                                <dd class="hero__fact--accent">$500 MXN pago único</dd>
+                            </div>
+                        </dl>
                     </div>
 
-                    <figure class="hero__media" data-hero>
+                    <figure class="hero__media">
                         <picture>
                             <source type="image/webp"
                                 srcset="IMGS/Hero-800.webp 800w, IMGS/Hero-1280.webp 1280w"
                                 sizes="(min-width: 1024px) 560px, (min-width: 768px) 720px, calc(100vw - 40px)" />
-                            <img alt="Estudiantes felices BUAP" src="IMGS/Hero.jpeg" width="1280" height="960"
-                                decoding="async" />
+                            <img src="IMGS/Hero.jpeg" alt="Generación anterior de aspirantes al examen de admisión BUAP en clase presencial en Puebla"
+                                width="1280" height="960" fetchpriority="high" decoding="async" />
                         </picture>
+                        <figcaption class="hero__caption">Aspirantes de la generación anterior en jornada presencial de Puebla.</figcaption>
                     </figure>
-
                 </div>
             </div>
         </section>
 
-        <!-- Sobre el Curso -->
-        <section class="section" id="curso" aria-labelledby="curso-titulo">
+        <!-- Mini Reto Interactivo EXANI -->
+        <section class="section" id="reto" aria-labelledby="reto-titulo">
             <div class="container">
-                <div class="section-head" data-reveal>
-                    <p class="eyebrow">Excelencia Académica</p>
-                    <h2 class="section-title" id="curso-titulo">Expertas en tu formación</h2>
-                </div>
-                <div class="cards cards--areas">
-                    <article class="card tint-mint" data-reveal data-lift>
-                        <span class="card__icon">
-                            <svg class="icon" aria-hidden="true">
-                                <use href="#i-flask" />
-                            </svg>
-                        </span>
-                        <h3 class="card__title">Naturales</h3>
-                        <p class="card__text">Biología, Química y Salud con instructoras capacitadas directamente por
-                            la BUAP.</p>
-                    </article>
-                    <article class="card tint-sky" data-reveal data-lift>
-                        <span class="card__icon">
-                            <svg class="icon" aria-hidden="true">
-                                <use href="#i-ruler" />
-                            </svg>
-                        </span>
-                        <h3 class="card__title">Ingeniería</h3>
-                        <p class="card__text">Física y Matemáticas avanzadas con un enfoque práctico y dinámico.</p>
-                    </article>
-                    <article class="card tint-peach" data-reveal data-lift>
-                        <span class="card__icon">
-                            <svg class="icon" aria-hidden="true">
-                                <use href="#i-globe" />
-                            </svg>
-                        </span>
-                        <h3 class="card__title">Sociales</h3>
-                        <p class="card__text">Historia, formación cívica y ética para un puntaje perfecto en
-                            humanidades.</p>
-                    </article>
-                    <article class="card tint-yellow" data-reveal data-lift>
-                        <span class="card__icon">
-                            <svg class="icon" aria-hidden="true">
-                                <use href="#i-banknote" />
-                            </svg>
-                        </span>
-                        <h3 class="card__title">Económicas</h3>
-                        <p class="card__text">Administración y contabilidad simplificada para futuros financieros.</p>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- Modalidad Virtual vs Presencial -->
-        <section class="section section--surface" id="modalidad" aria-labelledby="modalidad-titulo">
-            <div class="container">
-                <div class="section-head" data-reveal>
-                    <h2 class="section-title" id="modalidad-titulo">Elige tu propia ruta de aprendizaje</h2>
-                    <p class="section-lead">Flexibilidad total para que estudies a tu ritmo, sin sacrificar
-                        resultados.</p>
-                </div>
-                <div class="modes">
-                    <!-- Virtual -->
-                    <article class="mode" data-reveal>
-                        <div class="mode__top">
-                            <span class="tag tag--purple">En Vivo</span>
-                            <span class="mode__icon mode__icon--purple">
-                                <svg class="icon" aria-hidden="true">
-                                    <use href="#i-monitor" />
-                                </svg>
-                            </span>
-                        </div>
-                        <h3 class="mode__title">Modalidad Virtual</h3>
-                        <ul class="facts">
-                            <li class="fact">
-                                <svg class="icon" aria-hidden="true">
-                                    <use href="#i-clock" />
-                                </svg>
-                                <div>
-                                    <p class="fact__title">Lunes a Domingo 7pm - 11pm</p>
-                                    <p class="fact__text">4 clases simultáneas vía Zoom.</p>
-                                </div>
+                <div class="reto-layout">
+                    <div class="reto-intro" data-reveal>
+                        <h2 class="section-title" id="reto-titulo">¿Pasarías el EXANI hoy? Haz el reto rápido</h2>
+                        <p class="section-lead">
+                            3 reactivos reales del estilo que resolvemos en TikTok (<strong>@retoexani2027</strong>) y en nuestras clases diarias en vivo. Responde y revisa la explicación al instante.
+                        </p>
+                        <ul class="reto-points">
+                            <li>
+                                <svg class="icon icon--sm" aria-hidden="true"><use href="#i-check" /></svg>
+                                Sin registro ni correo obligatorio
                             </li>
-                            <li class="fact">
-                                <svg class="icon" aria-hidden="true">
-                                    <use href="#i-messages" />
-                                </svg>
-                                <div>
-                                    <p class="fact__title">Grupos Premium</p>
-                                    <p class="fact__text">Acceso a WhatsApp/Facebook con 100+ simulaciones.</p>
-                                </div>
+                            <li>
+                                <svg class="icon icon--sm" aria-hidden="true"><use href="#i-check" /></svg>
+                                Retroalimentación inmediata por reactivo
                             </li>
-                            <li class="fact">
-                                <svg class="icon" aria-hidden="true">
-                                    <use href="#i-calendar-check" />
-                                </svg>
-                                <div>
-                                    <p class="fact__title">Hasta el final</p>
-                                    <p class="fact__text">El curso termina el 19 de Junio de 2027.</p>
-                                </div>
+                            <li>
+                                <svg class="icon icon--sm" aria-hidden="true"><use href="#i-check" /></svg>
+                                Al terminar puedes descargar el Kit PDF gratuito
                             </li>
                         </ul>
-                    </article>
-                    <!-- Presencial -->
-                    <article class="mode" data-reveal data-pin>
-                        <div class="mode__top">
-                            <span class="tag tag--orange">Cara a Cara</span>
-                            <span class="mode__icon mode__icon--orange">
-                                <svg class="icon" aria-hidden="true">
-                                    <use href="#i-map-pin" />
-                                </svg>
-                            </span>
+                    </div>
+
+                    <div class="quiz" id="quizApp" data-reveal aria-live="polite">
+                        <div class="quiz__top">
+                            <span class="quiz__subject" id="quizSubject">Pensamiento Matemático</span>
+                            <span class="quiz__step" id="quizStep">Reactivo 1 de 3</span>
                         </div>
-                        <h3 class="mode__title">Modalidad Presencial</h3>
-                        <div class="places">
-                            <div class="place">
-                                <p class="place__name">Puebla</p>
-                                <p class="place__when">Sábados intensivos</p>
+                        <div class="quiz__progress" aria-hidden="true">
+                            <div class="quiz__bar" id="quizBar" style="width: 33.33%"></div>
+                        </div>
+
+                        <div id="quizQuestionView">
+                            <h3 class="quiz__question" id="quizQuestion">
+                                Si 3x − 7 = 2x + 5, ¿cuál es el valor de 2x − 1?
+                            </h3>
+                            <div class="quiz__options" id="quizOptions" role="group" aria-label="Opciones de respuesta">
+                                <button type="button" class="quiz__option" data-idx="0"><span class="quiz__letter">A</span><span>12</span></button>
+                                <button type="button" class="quiz__option" data-idx="1"><span class="quiz__letter">B</span><span>23</span></button>
+                                <button type="button" class="quiz__option" data-idx="2"><span class="quiz__letter">C</span><span>25</span></button>
+                                <button type="button" class="quiz__option" data-idx="3"><span class="quiz__letter">D</span><span>11</span></button>
+                            </div>
+                            <div class="quiz__feedback" id="quizFeedback" hidden>
+                                <p class="quiz__feedback-title" id="quizFeedbackTitle"></p>
+                                <p class="quiz__feedback-text" id="quizFeedbackText"></p>
+                                <button type="button" class="btn btn--primary" id="quizNext">
+                                    Siguiente reactivo
+                                    <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-right" /></svg>
+                                </button>
                             </div>
                         </div>
-                        <ul class="facts">
-                            <li class="fact fact--check">
-                                <svg class="icon" aria-hidden="true">
-                                    <use href="#i-circle-check" />
-                                </svg>
-                                <p>Pensamiento Matemático &amp; Comprensión Lectora</p>
-                            </li>
-                            <li class="fact fact--check">
-                                <svg class="icon" aria-hidden="true">
-                                    <use href="#i-circle-check" />
-                                </svg>
-                                <p>Habilidades Blandas &amp; Orientación</p>
-                            </li>
-                        </ul>
-                    </article>
-                </div>
-            </div>
-        </section>
 
-        <!-- Precio Section -->
-        <section class="section" id="precio" aria-labelledby="precio-titulo">
-            <div class="container">
-                <div class="price-card" data-reveal>
-                    <span class="badge">Inversión Única</span>
-                    <h2 class="price-card__title" id="precio-titulo"><b>Un solo pago </b> para ambas modalidades</h2>
-                    <p class="price-card__amount">
-                        <span class="price-card__figure">$450</span>
-                        <span class="price-card__currency">Pesos</span>
-                    </p>
-                    <p class="price-card__text">
-                        Sin mensualidades ni costos ocultos. Acceso total a las plataformas, clases en vivo y
-                        materiales físicos/digitales.
-                    </p>
-                    <a href="https://wa.me/522212043005?text=Holaa,%20me%20gustaría%20asegurar%20mi%20lugar%20en%20BUAP."
-                        target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--lg">
-                        <svg class="icon icon--sm" aria-hidden="true">
-                            <use href="#i-message-circle" />
-                        </svg>
-                        Enviar WhatsApp
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Beneficios Bento Grid -->
-        <section class="section section--surface" id="beneficios" aria-labelledby="beneficios-titulo">
-            <div class="container">
-                <div class="bento">
-                    <div class="card tint-lavender" data-reveal>
-                        <p class="eyebrow">Lo que obtienes</p>
-                        <h2 class="bento__title" id="beneficios-titulo">Acompañamiento Personalizado</h2>
-                        <ul class="checklist">
-                            <li class="check">
-                                <svg class="icon" aria-hidden="true">
-                                    <use href="#i-badge-check" />
-                                </svg>
-                                <p>Clases virtuales diarias y grabadas para repaso infinito.</p>
-                            </li>
-                            <li class="check">
-                                <svg class="icon" aria-hidden="true">
-                                    <use href="#i-badge-check" />
-                                </svg>
-                                <p>Biblioteca masiva de materiales y guías interactivas.</p>
-                            </li>
-                            <li class="check">
-                                <svg class="icon" aria-hidden="true">
-                                    <use href="#i-badge-check" />
-                                </svg>
-                                <p>Asesoría experta en cada paso del proceso de admisión.</p>
-                            </li>
-                            <li class="check">
-                                <svg class="icon" aria-hidden="true">
-                                    <use href="#i-badge-check" />
-                                </svg>
-                                <p>Simulacros reales bajo presión de tiempo.</p>
-                            </li>
-                        </ul>
-                    </div>
-                    <div class="card tint-yellow-bold bento__accent" data-reveal>
-                        <div>
-                            <span class="card__icon">
-                                <svg class="icon" aria-hidden="true">
-                                    <use href="#i-rocket" />
-                                </svg>
-                            </span>
-                            <p class="bento__quote">Tu meta es entrar a la BUAP, nuestra meta es llevarte ahí.</p>
-                        </div>
-                        <div>
-                            <p class="bento__stat">100%</p>
-                            <p class="bento__stat-label">Compromiso con tu ingreso</p>
+                        <div class="quiz__result" id="quizResultView" hidden>
+                            <p class="quiz__score" id="quizScore">3 / 3</p>
+                            <h3 class="quiz__result-title" id="quizResultTitle">Excelente arranque</h3>
+                            <p class="quiz__result-text" id="quizResultText">
+                                Con 560 horas en vivo y simulacros diarios aseguras constancia de aquí al 1 de junio de 2027.
+                            </p>
+                            <div class="quiz__result-actions">
+                                <a href="assets/kit-supervivencia-buap-2027.pdf" download="Kit-Supervivencia-BUAP-2027.pdf" class="btn btn--primary">
+                                    <svg class="icon icon--sm" aria-hidden="true"><use href="#i-download" /></svg>
+                                    Descargar Kit PDF gratis
+                                </a>
+                                <button type="button" class="btn btn--secondary" id="quizRestart">
+                                    <svg class="icon icon--sm" aria-hidden="true"><use href="#i-refresh" /></svg>
+                                    Repetir reto
+                                </button>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Plataforma de estudio (solo informativa: sin enlaces a la plataforma) -->
-        <section class="section" id="plataforma" aria-labelledby="plataforma-titulo">
+        <!-- Temario y Áreas -->
+        <section class="section section--white" id="temario" aria-labelledby="temario-titulo">
             <div class="container">
                 <div class="section-head" data-reveal>
-                    <p class="eyebrow">Plataforma de estudio</p>
-                    <h2 class="section-title" id="plataforma-titulo">Practica, compite y simula el examen</h2>
-                    <p class="section-lead">Además de las clases en vivo, tendrás una plataforma para practicar por tu
-                        cuenta con preguntas tipo EXANI II. Tu acceso se activa cuando se confirma tu pago.</p>
+                    <h2 class="section-title" id="temario-titulo">Temario completo EXANI I y II + 4 áreas BUAP</h2>
+                    <p class="section-lead">
+                        Empezamos con el tronco común desde tu primer día de clases y abrimos las 4 áreas específicas en febrero de 2027, alineadas con la convocatoria oficial y el formato presencial en laptops de CU BUAP.
+                    </p>
                 </div>
-                <div class="cards cards--platform">
-                    <article class="card tint-sky" data-reveal data-lift>
-                        <span class="card__icon">
-                            <svg class="icon" aria-hidden="true">
-                                <use href="#i-list-checks" />
-                            </svg>
-                        </span>
-                        <h3 class="card__title">Práctica por temas</h3>
-                        <p class="card__text">Elige el tema que quieres reforzar y recibe retroalimentación de cada
-                            reactivo.</p>
-                    </article>
-                    <article class="card tint-yellow" data-reveal data-lift>
-                        <span class="card__icon">
-                            <svg class="icon" aria-hidden="true">
-                                <use href="#i-trophy" />
-                            </svg>
-                        </span>
-                        <h3 class="card__title">Liga competitiva</h3>
-                        <p class="card__text">Lo que practicas cuenta para tu posición en la liga, así que estudiar
-                            tiene su recompensa.</p>
-                    </article>
-                    <article class="card tint-rose" data-reveal data-lift>
-                        <span class="card__icon">
-                            <svg class="icon" aria-hidden="true">
-                                <use href="#i-zap" />
-                            </svg>
-                        </span>
-                        <h3 class="card__title">Duelos entre alumnos</h3>
-                        <p class="card__text">Rétalos a un duelo: en vivo si tu rival está conectado, o con 24 horas
-                            para responder si no.</p>
-                    </article>
-                    <article class="card tint-peach" data-reveal data-lift>
-                        <span class="card__icon">
-                            <svg class="icon" aria-hidden="true">
-                                <use href="#i-timer" />
-                            </svg>
-                        </span>
-                        <h3 class="card__title">Simulacros cronometrados</h3>
-                        <p class="card__text">Practica contra el reloj para que la presión del tiempo no te sorprenda
-                            el día del examen.</p>
-                    </article>
-                    <article class="card tint-mint" data-reveal data-lift>
-                        <span class="card__icon">
-                            <svg class="icon" aria-hidden="true">
-                                <use href="#i-shield-check" />
-                            </svg>
-                        </span>
-                        <h3 class="card__title">Reactivos verificados</h3>
-                        <p class="card__text">Cada pregunta se revisa antes de entrar al banco: formato, cálculo y
-                            una resolución a ciegas.</p>
-                    </article>
-                    <article class="card tint-lavender" data-reveal data-lift>
-                        <span class="card__icon">
-                            <svg class="icon" aria-hidden="true">
-                                <use href="#i-file-text" />
-                            </svg>
-                        </span>
-                        <h3 class="card__title">Guías y exámenes en PDF</h3>
-                        <p class="card__text">100 guías EXANI y 50 exámenes de práctica para repasar a tu ritmo.</p>
-                    </article>
-                </div>
-                <div class="cta-row" data-reveal>
-                    <a href="https://wa.me/522212043005?text=Holaa,%20me%20gustaría%20asegurar%20mi%20lugar%20en%20BUAP."
-                        target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--lg">
-                        <svg class="icon icon--sm" aria-hidden="true">
-                            <use href="#i-message-circle" />
-                        </svg>
-                        Inscribirme por WhatsApp
-                    </a>
+
+                <div class="syllabus" data-reveal>
+                    <div class="syllabus__core">
+                        <h3 class="syllabus__heading">Tronco común activo todos los días</h3>
+                        <ul class="core-grid">
+                            <li><strong>Comprensión Lectora</strong><span>Análisis textual, inferencia y lectura rápida bajo tiempo.</span></li>
+                            <li><strong>Redacción Indirecta</strong><span>Ortografía, cohesión, sintaxis y estilo académico EXANI.</span></li>
+                            <li><strong>Pensamiento Matemático</strong><span>Álgebra, geometría, probabilidad y problemas razonados.</span></li>
+                            <li><strong>Habilidades Blandas</strong><span>Toma de decisiones y razonamiento situacional.</span></li>
+                            <li><strong>Pensamiento Científico</strong><span>Bases metodológicas y lectura de datos experimentales.</span></li>
+                            <li><strong>Inglés</strong><span>Comprensión lectora y estructuras evaluadas en admisión.</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="syllabus__areas">
+                        <h3 class="syllabus__heading">Áreas específicas · abren en febrero 2027</h3>
+                        <div class="areas-grid">
+                            <article class="area-item">
+                                <svg class="icon" aria-hidden="true"><use href="#i-flask" /></svg>
+                                <div>
+                                    <h4>Naturales y de la Salud</h4>
+                                    <p>Biología, Química y fundamentos biomédicos para Medicina, Enfermería, Estomatología y afines.</p>
+                                </div>
+                            </article>
+                            <article class="area-item">
+                                <svg class="icon" aria-hidden="true"><use href="#i-compass" /></svg>
+                                <div>
+                                    <h4>Ingenierías y Exactas</h4>
+                                    <p>Física, precálculo y matemáticas aplicadas con resolución guiada paso a paso.</p>
+                                </div>
+                            </article>
+                            <article class="area-item">
+                                <svg class="icon" aria-hidden="true"><use href="#i-globe" /></svg>
+                                <div>
+                                    <h4>Sociales y Humanidades</h4>
+                                    <p>Historia, derecho, formación cívica y análisis argumentativo para licenciaturas sociales.</p>
+                                </div>
+                            </article>
+                            <article class="area-item">
+                                <svg class="icon" aria-hidden="true"><use href="#i-bar-chart" /></svg>
+                                <div>
+                                    <h4>Económico-Administrativas</h4>
+                                    <p>Administración, contabilidad y estadística básica para finanzas, economía y negocios.</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
 
+        <!-- Horario Oficial + Modalidades -->
+        <section class="section" id="horario" aria-labelledby="horario-titulo">
+            <div class="container">
+                <div class="section-head section-head--row" data-reveal>
+                    <div>
+                        <h2 class="section-title" id="horario-titulo">Horario oficial de clases en vivo</h2>
+                        <p class="section-lead">
+                            28 clases cada semana con 8 profesoras de la BUAP. Lunes a sábado temario estructurado y domingos dedicados al repaso semanal.
+                        </p>
+                    </div>
+                    <div class="section-head__actions">
+                        <button type="button" class="btn btn--secondary" data-lightbox-src="assets/horario-buap-2027.jpeg" data-lightbox-alt="Horario oficial de clases en vivo del Curso Intensivo BUAP 2027">
+                            <svg class="icon icon--sm" aria-hidden="true"><use href="#i-expand" /></svg>
+                            Ampliar horario
+                        </button>
+                        <a href="assets/horario-buap-2027.jpeg" download="Horario-Curso-BUAP-2027.jpeg" class="btn btn--secondary">
+                            <svg class="icon icon--sm" aria-hidden="true"><use href="#i-download" /></svg>
+                            Guardar imagen
+                        </a>
+                    </div>
+                </div>
+
+                <figure class="showcase-frame" data-reveal>
+                    <button type="button" class="showcase-frame__trigger" data-lightbox-src="assets/horario-buap-2027.jpeg" data-lightbox-alt="Horario oficial de clases en vivo del Curso Intensivo BUAP 2027" aria-label="Abrir horario en pantalla completa">
+                        <img src="assets/horario-buap-2027.jpeg" alt="Horario oficial de clases de lunes a domingo de 7:00 a 11:00 pm con las 8 profesoras de la BUAP y repaso semanal los domingos" width="2880" height="1800" loading="lazy" decoding="async" />
+                    </button>
+                </figure>
+
+                <div class="modes-grid" data-reveal>
+                    <article class="mode-card">
+                        <div class="mode-card__head">
+                            <svg class="icon" aria-hidden="true"><use href="#i-video" /></svg>
+                            <h3>Virtual en vivo · Incluido en tus $500</h3>
+                        </div>
+                        <p class="mode-card__lead">Zoom y Meet de lunes a domingo, 7:00 a 11:00 pm (4 sesiones diarias · 560 horas).</p>
+                        <ul class="clean-list">
+                            <li>Del 10 de diciembre de 2026 al 1 de junio de 2027 (20 semanas · 140 días continuos).</li>
+                            <li>4 Classrooms con todas las clases grabadas si algún día no puedes entrar en vivo.</li>
+                            <li>Resolución de dudas en vivo por Zoom y todo el día en el grupo de WhatsApp.</li>
+                        </ul>
+                    </article>
+
+                    <article class="mode-card">
+                        <div class="mode-card__head">
+                            <svg class="icon" aria-hidden="true"><use href="#i-map-pin" /></svg>
+                            <h3>Presenciales sabatinas en Puebla · Opcional</h3>
+                        </div>
+                        <p class="mode-card__lead">Arrancan en marzo de 2027 con las mismas profesoras que ya conoces de Zoom.</p>
+                        <ul class="clean-list">
+                            <li>Costo extra simbólico de $10 a $20 MXN por hora presencial según asesora.</li>
+                            <li>La sede en Puebla se confirma en febrero de 2027 al salir la convocatoria oficial (el año pasado fueron en Parque Ecológico).</li>
+                            <li>Totalmente opcionales: el curso virtual ya cubre el 100% del temario.</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resultados y Evidencia -->
+        <section class="section section--white" id="resultados" aria-labelledby="resultados-titulo">
+            <div class="container">
+                <div class="section-head section-head--row" data-reveal>
+                    <div>
+                        <h2 class="section-title" id="resultados-titulo">Resultados verificados BUAP 2026 y clases reales</h2>
+                        <p class="section-lead">
+                            Capturas reales de resultados de admisión de aspirantes que se prepararon con nuestras profesoras (datos personales protegidos) y fotografías de jornadas presenciales.
+                        </p>
+                    </div>
+                    <div class="section-head__actions">
+                        <button type="button" class="btn btn--secondary" data-lightbox-src="assets/resultados-buap-2026.jpeg" data-lightbox-alt="Evidencia verificada de puntajes BUAP 2026 y clases presenciales">
+                            <svg class="icon icon--sm" aria-hidden="true"><use href="#i-expand" /></svg>
+                            Ver a detalle
+                        </button>
+                    </div>
+                </div>
+
+                <dl class="scores-strip" data-reveal>
+                    <div class="score-item">
+                        <dd>899.54</dd>
+                        <dt>Lic. en Economía</dt>
+                    </div>
+                    <div class="score-item">
+                        <dd>832.23</dd>
+                        <dt>Medicina · Puebla</dt>
+                    </div>
+                    <div class="score-item">
+                        <dd>781.59</dd>
+                        <dt>Ingeniería Civil · CU2</dt>
+                    </div>
+                    <div class="score-item">
+                        <dd>765.41</dd>
+                        <dt>Preparatoria Amozoc</dt>
+                    </div>
+                </dl>
+
+                <figure class="showcase-frame" data-reveal>
+                    <button type="button" class="showcase-frame__trigger" data-lightbox-src="assets/resultados-buap-2026.jpeg" data-lightbox-alt="Resultados verificados BUAP 2026 y fotografías de clases presenciales" aria-label="Ampliar evidencia de resultados BUAP 2026">
+                        <img src="assets/resultados-buap-2026.jpeg" alt="Collage de puntajes aprobatorios BUAP 2026 y fotos reales de profesoras impartiendo clases presenciales" width="1440" height="960" loading="lazy" decoding="async" />
+                    </button>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Kit de Supervivencia PDF Gratis -->
+        <section class="section section--tint" id="kit" aria-labelledby="kit-titulo">
+            <div class="container">
+                <div class="kit-banner" data-reveal>
+                    <div class="kit-banner__copy">
+                        <h2 class="section-title" id="kit-titulo">Descarga gratis el Kit de Supervivencia BUAP 2027</h2>
+                        <p class="kit-banner__lead">
+                            El PDF que mencionamos en nuestros videos de TikTok: mapa de temas con mayor peso en EXANI-II, errores trampa que más bajan puntaje, calendario clave del proceso BUAP y plan de estudio práctico en 3 páginas listas para imprimir o leer en tu celular.
+                        </p>
+                    </div>
+                    <div class="kit-banner__action">
+                        <a href="assets/kit-supervivencia-buap-2027.pdf" download="Kit-Supervivencia-BUAP-2027.pdf"
+                            class="btn btn--primary btn--lg btn--block">
+                            <svg class="icon icon--sm" aria-hidden="true"><use href="#i-file-text" /></svg>
+                            Descargar Kit PDF gratis
+                        </a>
+                        <span class="kit-banner__meta">PDF · 3 páginas · Descarga directa sin registro</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Inversión y Pasos de Inscripción -->
+        <section class="section" id="precio" aria-labelledby="precio-titulo">
+            <div class="container">
+                <div class="pricing-layout">
+                    <article class="pricing-card" data-reveal>
+                        <h2 class="pricing-card__title" id="precio-titulo">Pago único por los 5 meses completos</h2>
+                        <p class="pricing-card__amount">
+                            <span class="pricing-card__figure">$500</span>
+                            <span class="pricing-card__currency">MXN · pago único</span>
+                        </p>
+                        <p class="pricing-card__unit">Equivale a $3.57 al día (menos de $0.89 por hora en vivo). Sin mensualidades ni letras chiquitas.</p>
+
+                        <ul class="included-list">
+                            <li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-check" /></svg><span><strong>560 horas en vivo</strong> por Zoom y Meet (Lun–Dom, 7 a 11 pm)</span></li>
+                            <li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-check" /></svg><span><strong>4 Classrooms</strong> con todas las sesiones grabadas desde el día 1</span></li>
+                            <li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-check" /></svg><span><strong>100 guías EXANI en PDF</strong> + <strong>50 exámenes de práctica</strong></span></li>
+                            <li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-check" /></svg><span><strong>Preguntas oficiales BUAP 2025</strong>, guía 2026 y <strong>guía 2027 gratis</strong> al salir</span></li>
+                            <li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-check" /></svg><span>Grupo de Facebook con material diario + grupo de WhatsApp para dudas</span></li>
+                        </ul>
+
+                        <a href="https://wa.me/5212205768678?text=Hola%2C%20quiero%20inscribirme%20al%20Curso%20Intensivo%20BUAP%202027%20(%24500%20pago%20%C3%BAnico).%20%C2%BFMe%20compartes%20los%20datos%20de%20pago%3F"
+                            target="_blank" rel="noopener noreferrer" data-wa-link class="btn btn--cta btn--lg btn--block">
+                            <svg class="icon icon--sm" aria-hidden="true"><use href="#i-message-circle" /></svg>
+                            Apartar mi lugar por WhatsApp
+                        </a>
+                    </article>
+
+                    <div class="steps-panel" data-reveal>
+                        <h3 class="steps-panel__title">¿Cómo funciona la inscripción?</h3>
+                        <p class="steps-panel__lead">Proceso claro y acompañado en 3 pasos para que tú o tus papás tengan certeza en cada momento.</p>
+
+                        <ol class="steps-list">
+                            <li>
+                                <span class="step-num" aria-hidden="true">1</span>
+                                <div>
+                                    <h4>Pide los datos de pago por WhatsApp</h4>
+                                    <p>Te enviamos cuenta para transferencia SPEI, depósito en OXXO o ventanilla bancaria. También resolvemos cualquier duda del curso o de tu carrera.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="step-num" aria-hidden="true">2</span>
+                                <div>
+                                    <h4>Envía tu comprobante y datos del aspirante</h4>
+                                    <p>Comparte foto del pago junto con: número de WhatsApp del aspirante, nombre completo, área o carrera deseada y link de perfil de Facebook (opcional, para los grupos de estudio).</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="step-num" aria-hidden="true">3</span>
+                                <div>
+                                    <h4>Validación y acceso el mismo día</h4>
+                                    <p>Revisamos y autorizamos tu inscripción; enseguida recibes los pasos con nuestra coordinadora para sumarte al grupo de WhatsApp, Facebook y los 4 Classrooms con grabaciones.</p>
+                                </div>
+                            </li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Preguntas Frecuentes -->
+        <section class="section section--white" id="faq" aria-labelledby="faq-titulo">
+            <div class="container container--narrow">
+                <div class="section-head" data-reveal>
+                    <h2 class="section-title" id="faq-titulo">Preguntas frecuentes</h2>
+                </div>
+
+                <div class="faq-list" data-reveal>
+                    <details class="faq-item">
+                        <summary class="faq-item__q">
+                            <span>¿Cuándo inició el curso y qué pasa con las clases que ya pasaron?</span>
+                            <svg class="icon icon--sm faq-item__icon" aria-hidden="true"><use href="#i-plus" /></svg>
+                        </summary>
+                        <div class="faq-item__a">
+                            <p>El curso inició la semana pasada, el <strong>10 de diciembre de 2026</strong>, y termina el <strong>1 de junio de 2027</strong>. Todas las sesiones quedan grabadas en los 4 Classrooms para que te pongas al corriente a tu ritmo desde la primera clase, además de los repasos generales cada domingo.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary class="faq-item__q">
+                            <span>¿Los $500 MXN son mensuales o cubren todo el curso?</span>
+                            <svg class="icon icon--sm faq-item__icon" aria-hidden="true"><use href="#i-plus" /></svg>
+                        </summary>
+                        <div class="faq-item__a">
+                            <p>Es un <strong>pago único de $500 MXN</strong> por los 5 meses completos (20 semanas · 560 horas en vivo por Zoom y Meet). No hay mensualidades ni cuotas de material digital.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary class="faq-item__q">
+                            <span>¿Cuándo abren las clases por área específica?</span>
+                            <svg class="icon icon--sm faq-item__icon" aria-hidden="true"><use href="#i-plus" /></svg>
+                        </summary>
+                        <div class="faq-item__a">
+                            <p>Naturales y Salud, Ingenierías, Sociales y Económico-Administrativas se aperturan en <strong>febrero de 2027</strong> en cuanto la BUAP publique su convocatoria oficial, para estudiar exactamente sobre el temario vigente y el formato presencial en laptops de CU BUAP.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary class="faq-item__q">
+                            <span>¿Las clases presenciales sabatinas en Puebla tienen costo adicional?</span>
+                            <svg class="icon icon--sm faq-item__icon" aria-hidden="true"><use href="#i-plus" /></svg>
+                        </summary>
+                        <div class="faq-item__a">
+                            <p>Sí, son completamente opcionales y las anuncian las profesoras en marzo de 2027 con una cuota accesible de $10, $15 o $20 MXN por hora presencial según la asesora. La sede en Puebla se confirma en febrero tras la convocatoria oficial.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary class="faq-item__q">
+                            <span>¿Cómo confirmo que el curso es real antes de transferir?</span>
+                            <svg class="icon icon--sm faq-item__icon" aria-hidden="true"><use href="#i-plus" /></svg>
+                        </summary>
+                        <div class="faq-item__a">
+                            <p>No manejamos clases muestra, pero arriba puedes revisar el <strong>horario completo</strong> con las 8 profesoras, las <strong>capturas verificadas de resultados BUAP 2026</strong>, fotografías de clases presenciales y descargar gratis nuestro <strong>Kit de Supervivencia en PDF</strong> antes de tomar cualquier decisión.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
     </main>
 
     <!-- Footer -->
@@ -595,205 +601,103 @@
         <div class="container">
             <div class="footer__top">
                 <div class="footer__brand">
-                    <div class="brand">
-                        <svg class="icon" aria-hidden="true">
-                            <use href="#i-school" />
-                        </svg>
-                        <span>Asesorías Select</span>
-                    </div>
+                    <a class="brand" href="#inicio">
+                        <img class="brand__mark" src="assets/logo-reto-exani.png" alt="" width="34" height="34" />
+                        <span class="brand__name">Reto EXANI 2027</span>
+                    </a>
                     <p>
-                        Preparación integral de alto rendimiento para el examen de admisión BUAP 2027. Liderados por
-                        expertos formados institucionalmente.
+                        Curso Intensivo de preparación para el examen de admisión BUAP 2027 (EXANI I y II). 8 profesoras de la BUAP · 560 horas en vivo · Pago único de $500 MXN.
                     </p>
                 </div>
+
                 <div class="footer__cols">
                     <nav aria-labelledby="footer-nav">
-                        <h2 class="footer__heading" id="footer-nav">Navegación</h2>
+                        <h2 class="footer__heading" id="footer-nav">Secciones</h2>
                         <ul class="footer__list">
-                            <li><a class="footer__link" href="#inicio">Inicio</a></li>
-                            <li><a class="footer__link" href="#curso">Sobre el Curso</a></li>
-                            <li><a class="footer__link" href="#">Testimonios</a></li>
+                            <li><a class="footer__link" href="#reto">Reto EXANI</a></li>
+                            <li><a class="footer__link" href="#temario">Temario y áreas</a></li>
+                            <li><a class="footer__link" href="#horario">Horario oficial</a></li>
+                            <li><a class="footer__link" href="#resultados">Resultados 2026</a></li>
+                            <li><a class="footer__link" href="#kit">Kit PDF gratis</a></li>
                         </ul>
                     </nav>
+
                     <div>
-                        <h2 class="footer__heading">Contacto</h2>
-                        <!-- Fila de contacto -->
+                        <h2 class="footer__heading">Contacto directo</h2>
                         <ul class="footer__list">
-
-                            <!-- Teléfono clickeable -->
                             <li>
-                                <a href="tel:+522212043005" class="footer__link">
-                                    <svg class="icon icon--sm" aria-hidden="true">
-                                        <use href="#i-phone" />
-                                    </svg>
-                                    +52 221 204 3005
+                                <a href="tel:+522205768678" class="footer__link">
+                                    <svg class="icon icon--sm" aria-hidden="true"><use href="#i-phone" /></svg>
+                                    +52 220 576 8678
                                 </a>
                             </li>
-
-                            <!-- WhatsApp -->
                             <li>
-                                <a href="https://wa.me/522212043005?text=Holaa,%20me%20gustaría%20asegurar%20mi%20lugar%20en%20BUAP."
-                                    target="_blank" rel="noopener noreferrer" class="footer__link">
-                                    <svg class="icon icon--sm" aria-hidden="true">
-                                        <use href="#i-message-circle" />
-                                    </svg>
-                                    WhatsApp
+                                <a href="https://wa.me/5212205768678?text=Hola%2C%20me%20interesa%20el%20Curso%20Intensivo%20BUAP%202027%20(%24500%20pago%20%C3%BAnico)."
+                                    target="_blank" rel="noopener noreferrer" data-wa-link class="footer__link">
+                                    <svg class="icon icon--sm" aria-hidden="true"><use href="#i-message-circle" /></svg>
+                                    Escribir por WhatsApp
                                 </a>
                             </li>
-
                         </ul>
                     </div>
                 </div>
             </div>
+
             <div class="footer__bottom">
-                <p>© 2026 Asesorías Select. BUAP 2027 Preparación.</p>
-                <p class="footer__tag">Curso Select</p>
+                <p>© 2026 Reto EXANI 2027 · Curso Intensivo Admisión BUAP 2027.</p>
+                <p>No afiliado institucionalmente a la Benemérita Universidad Autónoma de Puebla.</p>
             </div>
         </div>
     </footer>
 
-    <button type="button" class="fab" id="shareOpen" aria-label="Compartir">
-        <svg class="icon" aria-hidden="true">
-            <use href="#i-share" />
-        </svg>
+    <!-- Botón flotante para compartir -->
+    <button type="button" class="fab" id="shareOpen" aria-label="Compartir esta página">
+        <svg class="icon" aria-hidden="true"><use href="#i-share" /></svg>
     </button>
 
+    <!-- Diálogo de compartir -->
     <dialog id="shareModal" class="dialog" aria-labelledby="shareTitle">
         <div class="dialog__card">
-
             <button type="button" class="dialog__close" data-share="close" aria-label="Cerrar">
-                <svg class="icon" aria-hidden="true">
-                    <use href="#i-x" />
-                </svg>
+                <svg class="icon" aria-hidden="true"><use href="#i-x" /></svg>
             </button>
 
             <div class="dialog__head">
-                <span class="card__icon">
-                    <svg class="icon" aria-hidden="true">
-                        <use href="#i-users" />
-                    </svg>
-                </span>
-                <h2 class="dialog__title" id="shareTitle">¿Quieres compartir nuestra página?</h2>
-                <p class="dialog__text">Envíala a tus papás o amigos para que conozcan tu plan de estudio hacia la
-                    BUAP.</p>
+                <h2 class="dialog__title" id="shareTitle">Comparte el curso con tus papás o amigos</h2>
+                <p class="dialog__text">Envía el enlace directo con el horario, resultados y el Kit PDF gratuito para admisión BUAP 2027.</p>
             </div>
 
             <div class="dialog__actions">
-                <button type="button" data-share="whatsapp" class="btn btn--primary btn--lg btn--block">
-                    <svg class="icon icon--sm" aria-hidden="true">
-                        <use href="#i-message-circle" />
-                    </svg>
+                <button type="button" data-share="whatsapp" class="btn btn--cta btn--lg btn--block">
+                    <svg class="icon icon--sm" aria-hidden="true"><use href="#i-message-circle" /></svg>
                     Enviar por WhatsApp
                 </button>
-
                 <button type="button" data-share="copy" class="btn btn--secondary btn--lg btn--block">
-                    <svg class="icon icon--sm" aria-hidden="true">
-                        <use href="#i-link" />
-                    </svg>
-                    <span class="btn__label" data-copy-label>Copiar Enlace</span>
+                    <svg class="icon icon--sm" aria-hidden="true"><use href="#i-link" /></svg>
+                    <span class="btn__label" data-copy-label>Copiar enlace</span>
                 </button>
-
                 <button type="button" data-share="native" class="btn btn--secondary btn--lg btn--block dialog__native">
-                    <svg class="icon icon--sm" aria-hidden="true">
-                        <use href="#i-share" />
-                    </svg>
+                    <svg class="icon icon--sm" aria-hidden="true"><use href="#i-share" /></svg>
                     Más opciones
                 </button>
             </div>
 
             <p class="sr-only" id="copyStatus" role="status" aria-live="polite"></p>
-
         </div>
     </dialog>
-    <script src="JS/main.js"></script>
-    <script>// ==========================================
-        // LÓGICA PARA EL DIÁLOGO DE COMPARTIR
-        // ==========================================
 
-        // 1. Función para abrir y cerrar el diálogo (<dialog> nativo: trae Escape, foco y fondo inerte)
-        function toggleShareModal() {
-            const modal = document.getElementById('shareModal');
-            // Navegadores sin <dialog>: en vez de un botón muerto, compartimos directo a WhatsApp
-            if (typeof modal.showModal !== 'function') return shareWhatsApp();
+    <!-- Lightbox nativo para ampliar Horario y Resultados -->
+    <dialog id="lightboxModal" class="lightbox" aria-label="Vista ampliada de imagen">
+        <div class="lightbox__inner">
+            <button type="button" class="lightbox__close" id="lightboxClose" aria-label="Cerrar imagen">
+                <svg class="icon" aria-hidden="true"><use href="#i-x" /></svg>
+            </button>
+            <img id="lightboxImg" src="assets/horario-buap-2027.jpeg" alt="Horario oficial de clases en vivo" />
+        </div>
+    </dialog>
 
-            if (modal.open) {
-                modal.close();
-            } else {
-                modal.showModal();
-            }
-        }
-
-        // 2. Función para compartir directo a WhatsApp
-        function shareWhatsApp() {
-            // Este es el mensaje que se enviará junto con tu link
-            const mensaje = "¡Hola! Encontré este curso de preparación para el examen de la BUAP 2027 y me interesa mucho. Checalo: ";
-            // Obtenemos tu dominio actual automáticamente (ej. cursoselect.vercel.app)
-            const url = window.location.href;
-
-            // Abrimos WhatsApp con el mensaje pre-cargado
-            window.open(`https://wa.me/?text=${encodeURIComponent(mensaje + " " + url)}`, '_blank');
-        }
-
-        // 3. Función para copiar el enlace al portapapeles
-        let temporizadorCopiado;
-
-        function copyLink() {
-            const url = window.location.href;
-            if (navigator.clipboard && navigator.clipboard.writeText) {
-                navigator.clipboard.writeText(url).then(confirmarCopiado, () => copiarConRespaldo(url));
-            } else {
-                copiarConRespaldo(url);
-            }
-        }
-
-        // Respaldo para contextos sin la API del portapapeles (http, navegadores viejos)
-        function copiarConRespaldo(url) {
-            const campo = document.createElement('textarea');
-            campo.value = url;
-            campo.setAttribute('readonly', '');
-            campo.style.position = 'fixed';
-            campo.style.opacity = '0';
-            document.body.appendChild(campo);
-            campo.select();
-            let copiado = false;
-            try { copiado = document.execCommand('copy'); } catch (e) { }
-            document.body.removeChild(campo);
-            if (copiado) confirmarCopiado();
-        }
-
-        // En lugar de un alert() que bloquea la página, el propio botón confirma y luego regresa a su texto
-        function confirmarCopiado() {
-            const etiqueta = document.querySelector('[data-copy-label]');
-            const aviso = document.getElementById('copyStatus');
-            if (!etiqueta.dataset.original) etiqueta.dataset.original = etiqueta.textContent;
-
-            aviso.textContent = "¡Enlace copiado al portapapeles!";
-            cambiarTexto(etiqueta, "¡Enlace copiado!");
-            clearTimeout(temporizadorCopiado);
-            temporizadorCopiado = setTimeout(() => cambiarTexto(etiqueta, etiqueta.dataset.original), 2000);
-        }
-
-        // Un desenfoque breve evita ver dos textos encimados a media transición
-        function cambiarTexto(elemento, texto) {
-            elemento.classList.add('is-swapping');
-            setTimeout(() => {
-                elemento.textContent = texto;
-                elemento.classList.remove('is-swapping');
-            }, 100);
-        }
-
-        // 4. Función Nativa (Abre el menú de compartir de iOS o Android)
-        function nativeShare() {
-            const url = window.location.href;
-            if (navigator.share) {
-                navigator.share({
-                    title: 'Curso Select BUAP 2027',
-                    text: '¡Mira este curso para asegurar lugar en la universidad!',
-                    url: url
-                }).catch((error) => console.log('Error compartiendo', error));
-            }
-        }</script>
-    <script src="JS/animaciones.js"></script>
+    <script src="JS/main.js" defer></script>
+    <script src="JS/animaciones.js" defer></script>
 </body>
 
 </html>

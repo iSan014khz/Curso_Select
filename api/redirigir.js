@@ -7,7 +7,7 @@
 
 const crypto = require('crypto');
 
-const NUMERO_WHATSAPP = '522212043005';
+const NUMERO_WHATSAPP = '5212205768678';
 const CODIGO_VALIDO = /^[A-Za-z0-9_-]{3,32}$/;
 const ESPERA_MAXIMA_MS = 1500; // solo aplica si el runtime no ofrece waitUntil
 

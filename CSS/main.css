@@ -960,6 +960,7 @@ a, button, summary {
    -------------------------------------------------------------------------- */
 .aeo-summary {
     margin-bottom: 36px;
+    padding: 8px 12px;
     border-top: 1.5px solid var(--ink);
     border-bottom: 1px solid var(--rule);
     background: var(--paper);

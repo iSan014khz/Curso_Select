@@ -1,0 +1,32 @@
+# Reto EXANI 2027 · Curso Intensivo Admisión BUAP 2027
+# Se permite el rastreo a buscadores tradicionales y motores de respuesta IA (AEO/GEO)
+
+User-agent: *
+Allow: /
+Disallow: /api/
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: https://reto-exani-2027.vercel.app/sitemap.xml

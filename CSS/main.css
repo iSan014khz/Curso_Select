@@ -956,8 +956,66 @@ a, button, summary {
 }
 
 /* --------------------------------------------------------------------------
-   Temario editorial (sin cajas repetitivas de colores)
+   Temario editorial + Tabla AEO de resumen verificable
    -------------------------------------------------------------------------- */
+.aeo-summary {
+    margin-bottom: 36px;
+    border-top: 1.5px solid var(--ink);
+    border-bottom: 1px solid var(--rule);
+    background: var(--paper);
+}
+
+.facts-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14.5px;
+    font-variant-numeric: tabular-nums;
+}
+
+.facts-table tr {
+    border-bottom: 1px solid var(--rule-soft);
+}
+
+.facts-table tr:last-child {
+    border-bottom: none;
+}
+
+.facts-table th,
+.facts-table td {
+    padding: 14px 16px;
+    text-align: left;
+    vertical-align: top;
+}
+
+.facts-table th {
+    width: 30%;
+    font-weight: 600;
+    color: var(--cobalt);
+}
+
+.facts-table td {
+    color: var(--ink);
+}
+
+@media (max-width: 639px) {
+    .facts-table th,
+    .facts-table td {
+        display: block;
+        width: 100%;
+        padding: 10px 14px;
+    }
+
+    .facts-table th {
+        padding-bottom: 2px;
+        font-size: 13px;
+    }
+
+    .facts-table td {
+        padding-top: 2px;
+        padding-bottom: 12px;
+    }
+}
+
 .syllabus {
     display: grid;
     gap: 44px;

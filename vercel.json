@@ -4,5 +4,27 @@
     { "source": "/w/:codigo", "destination": "/api/redirigir?tipo=w&codigo=:codigo" },
     { "source": "/g", "destination": "/api/redirigir?tipo=g" },
     { "source": "/g/:codigo", "destination": "/api/redirigir?tipo=g&codigo=:codigo" }
+  ],
+  "headers": [
+    {
+      "source": "/llms.txt",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Cache-Control", "value": "public, max-age=3600" }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=86400, stale-while-revalidate=604800" }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+      ]
+    }
   ]
 }

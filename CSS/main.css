@@ -1736,6 +1736,450 @@ a, button, summary {
     .fab:hover {
         background: var(--cobalt);
     }
+
+    .guide-card:hover {
+        border-color: var(--cobalt);
+        transform: translateY(-2px);
+    }
+
+    .inline-link:hover {
+        color: var(--cobalt-hover);
+    }
+
+    .breadcrumbs a:hover {
+        color: var(--on-dark);
+    }
+}
+
+/* --------------------------------------------------------------------------
+   Horario accesible en HTML + Hub de Guías BUAP 2027 (SEO / AEO)
+   -------------------------------------------------------------------------- */
+.schedule-details {
+    margin-top: 20px;
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: var(--r-lg);
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.schedule-details .faq-item__q {
+    padding-top: 16px;
+    padding-bottom: 16px;
+    font-size: 15.5px;
+}
+
+.schedule-details__body {
+    padding-bottom: 20px;
+}
+
+.data-table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 12px;
+    padding-right: 12px;
+    border: 1px solid var(--rule);
+    border-radius: var(--r-md);
+    background: var(--surface);
+}
+
+.data-table {
+    width: 100%;
+    min-width: 640px;
+    border-collapse: collapse;
+    font-size: 14px;
+    font-variant-numeric: tabular-nums;
+}
+
+.data-table thead th {
+    background: var(--cobalt-wash);
+    color: var(--cobalt-ink);
+    font-weight: 700;
+    font-size: 12.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 14px;
+    padding-right: 14px;
+    text-align: left;
+    border-bottom: 1.5px solid var(--cobalt);
+}
+
+.data-table tbody th,
+.data-table tbody td {
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 14px;
+    padding-right: 14px;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid var(--rule-soft);
+    color: var(--ink);
+}
+
+.data-table tbody tr:last-child th,
+.data-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.data-table tbody th {
+    font-weight: 600;
+    color: var(--cobalt);
+    white-space: nowrap;
+}
+
+.data-table small {
+    display: block;
+    margin-top: 2px;
+    font-size: 12.5px;
+    color: var(--ink-muted);
+}
+
+.guides-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+}
+
+@media (min-width: 680px) {
+    .guides-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 1024px) {
+    .guides-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+.guide-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 14px;
+    padding-top: 22px;
+    padding-bottom: 22px;
+    padding-left: 22px;
+    padding-right: 22px;
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: var(--r-lg);
+    transition: border-color 150ms ease, transform 180ms var(--ease-out);
+}
+
+.guide-card__title {
+    font-family: var(--font-display);
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+}
+
+.guide-card__desc {
+    margin-top: 8px;
+    font-size: 14.5px;
+    line-height: 1.5;
+    color: var(--ink-muted);
+}
+
+.guide-card__cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--cobalt);
+}
+
+.inline-link {
+    color: var(--cobalt);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    font-weight: 500;
+}
+
+.page-meta-bar {
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid var(--rule-soft);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    font-size: 13.5px;
+    color: var(--ink-muted);
+}
+
+.footer__cols--three {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+@media (min-width: 560px) {
+    .footer__cols--three {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+/* --------------------------------------------------------------------------
+   Páginas interiores de Guías BUAP 2027 (AEO / GEO Hub & Spoke)
+   -------------------------------------------------------------------------- */
+.article-hero {
+    background: var(--navy);
+    color: var(--on-dark);
+    padding-top: 32px;
+    padding-bottom: 48px;
+}
+
+@media (min-width: 768px) {
+    .article-hero {
+        padding-top: 44px;
+        padding-bottom: 60px;
+    }
+}
+
+.breadcrumbs {
+    margin-bottom: 18px;
+    font-size: 13.5px;
+    color: var(--on-dark-muted);
+}
+
+.breadcrumbs ol {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.breadcrumbs li {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.breadcrumbs li + li::before {
+    content: "/";
+    color: var(--on-dark-muted);
+}
+
+.breadcrumbs a {
+    color: var(--on-dark-soft);
+    transition: color 150ms ease;
+}
+
+.article-hero__title {
+    font-family: var(--font-display);
+    font-size: clamp(1.9rem, 4vw, 3rem);
+    font-weight: 700;
+    line-height: 1.08;
+    letter-spacing: -0.025em;
+    max-width: 24ch;
+    color: var(--on-dark);
+}
+
+.article-hero__lead {
+    margin-top: 16px;
+    max-width: 64ch;
+    font-size: 16.5px;
+    line-height: 1.55;
+    color: var(--on-dark-soft);
+}
+
+.article-meta {
+    margin-top: 22px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    font-size: 13.5px;
+    color: var(--on-dark-muted);
+}
+
+.article-meta strong {
+    color: var(--on-dark-soft);
+    font-weight: 600;
+}
+
+.article-main {
+    padding-top: 44px;
+    padding-bottom: 64px;
+}
+
+@media (min-width: 768px) {
+    .article-main {
+        padding-top: 56px;
+        padding-bottom: 84px;
+    }
+}
+
+.answer-capsule {
+    background: var(--cobalt-wash);
+    border: 1.5px solid var(--cobalt);
+    border-radius: var(--r-md);
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 22px;
+    padding-right: 22px;
+    margin-bottom: 36px;
+}
+
+.answer-capsule__label {
+    font-size: 12.5px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--cobalt);
+    margin-bottom: 8px;
+}
+
+.answer-capsule p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--cobalt-ink);
+}
+
+.answer-capsule strong {
+    color: var(--cobalt-ink);
+}
+
+.prose {
+    display: grid;
+    gap: 28px;
+}
+
+.prose-block {
+    display: grid;
+    gap: 14px;
+}
+
+.prose-block h2 {
+    font-family: var(--font-display);
+    font-size: clamp(1.45rem, 2.5vw, 1.95rem);
+    font-weight: 700;
+    line-height: 1.18;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    padding-top: 8px;
+}
+
+.prose-block h3 {
+    font-family: var(--font-display);
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.25;
+    color: var(--ink);
+    margin-top: 6px;
+}
+
+.prose-block p {
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--ink);
+    max-width: 72ch;
+}
+
+.prose-list {
+    display: grid;
+    gap: 10px;
+    padding-left: 0;
+}
+
+.prose-list li {
+    position: relative;
+    padding-left: 18px;
+    font-size: 15.5px;
+    line-height: 1.6;
+    color: var(--ink);
+}
+
+.prose-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 11px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--cobalt);
+}
+
+.sources-box {
+    margin-top: 12px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 22px;
+    padding-right: 22px;
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: var(--r-md);
+}
+
+.sources-box h2 {
+    font-family: var(--font-display);
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 10px;
+}
+
+.sources-box p,
+.sources-box li {
+    font-size: 14.5px;
+    line-height: 1.55;
+    color: var(--ink-muted);
+}
+
+.sources-box ul {
+    display: grid;
+    gap: 6px;
+    margin-top: 8px;
+}
+
+.article-cta {
+    margin-top: 36px;
+    padding-top: 28px;
+    padding-bottom: 28px;
+    padding-left: 26px;
+    padding-right: 26px;
+    background: var(--navy);
+    color: var(--on-dark);
+    border-radius: var(--r-xl);
+    display: grid;
+    gap: 18px;
+}
+
+.article-cta h2 {
+    font-family: var(--font-display);
+    font-size: clamp(1.4rem, 2.4vw, 1.85rem);
+    font-weight: 700;
+    line-height: 1.18;
+    color: var(--on-dark);
+}
+
+.article-cta p {
+    font-size: 15.5px;
+    line-height: 1.55;
+    color: var(--on-dark-soft);
+    max-width: 62ch;
+}
+
+.article-cta__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.related-section {
+    padding-top: 56px;
+    padding-bottom: 64px;
+    background: var(--surface);
+    border-top: 1px solid var(--rule-soft);
 }
 
 /* --------------------------------------------------------------------------
